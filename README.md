@@ -4,6 +4,8 @@ A rendering runtime for the browser. It takes a composition, a JSON document des
 
 This is the browser half of **Rendr**, the video rendering engine behind the live demos on [ayoubelomari.online](https://www.ayoubelomari.online/project/rendr). The same code runs those demos in your tab. Frame capture (CEF and shared memory) and encoding (FFmpeg) are separate and not in this repo.
 
+![The video example: a frame decoded and drawn in the browser, with the player, live stats and the composition JSON](docs/demo.jpg)
+
 ```js
 import { createRendr } from "./rendr-web/index.js";
 
